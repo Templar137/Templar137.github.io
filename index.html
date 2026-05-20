@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sangwon Son</title>
+  <meta name="description" content="Personal academic homepage of Sangwon Son." />
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #2563eb;
+      --card: #f9fafb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 32px;
+      align-items: center;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: var(--card);
+      border: 1px solid var(--line);
+      object-fit: cover;
+    }
+
+    .profile-placeholder {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #e5e7eb, #f9fafb);
+      border: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+      padding: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 42px;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-size: 15px;
+    }
+
+    .links a {
+      font-weight: 500;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 28px 0 8px;
+      font-size: 15px;
+    }
+
+    nav a {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    section {
+      padding: 32px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child {
+      border-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      margin: 0 0 4px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    .item {
+      margin-bottom: 22px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      margin-right: 6px;
+      margin-top: 6px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .button:hover {
+      text-decoration: none;
+      opacity: 0.92;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 32px 18px 64px;
+      }
+
+      header {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      h1 {
+        font-size: 34px;
+      }
+
+      .profile-img,
+      .profile-placeholder {
+        width: 128px;
+        height: 128px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <header>
+      <!-- 프로필 사진을 쓰려면 assets/profile.jpg 파일을 추가한 뒤 아래 div를 img 태그로 바꾸세요.
+      <img src="assets/profile.jpg" alt="Sangwon Son" class="profile-img" />
+      -->
+      <div class="profile-placeholder">Profile<br />Photo</div>
+
+      <div>
+        <h1>Sangwon Son</h1>
+        <p class="subtitle">Researcher / Student interested in AI, Robotics, and Vision-Language-Action Models</p>
+
+        <div class="links">
+          <a href="mailto:your.email@example.com">Email</a>
+          <a href="https://github.com/templar137">GitHub</a>
+          <a href="#">Google Scholar</a>
+          <a href="#">LinkedIn</a>
+          <a href="cv.pdf">CV</a>
+        </div>
+
+        <nav>
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I am interested in building intelligent systems that connect perception,
+        language, and action. My research interests include embodied AI,
+        robot learning, multimodal representation learning, and trustworthy AI systems.
+      </p>
+      <p>
+        This page is currently under construction. Please check back later for updates.
+      </p>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <span class="tag">Embodied AI</span>
+      <span class="tag">Vision-Language-Action Models</span>
+      <span class="tag">Robot Learning</span>
+      <span class="tag">Multimodal Learning</span>
+      <span class="tag">AI Safety</span>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <ul>
+        <li><strong>May 2026:</strong> Personal homepage launched.</li>
+        <li><strong>Coming soon:</strong> Add research updates, publications, and projects.</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <div class="item">
+        <h3>Paper Title Goes Here</h3>
+        <div class="meta">Author A, Sangwon Son, Author B · Conference / Journal · Year</div>
+        <p>
+          Short one-sentence summary of the paper.
+          <a href="#">Paper</a> · <a href="#">Code</a> · <a href="#">Project Page</a>
+        </p>
+      </div>
+
+      <p class="meta">Add your publications here.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="item">
+        <h3>Project Title</h3>
+        <div class="meta">Keyword 1 · Keyword 2 · Year</div>
+        <p>
+          Briefly describe what this project does, why it matters, and your role.
+          <a href="#">GitHub</a>
+        </p>
+      </div>
+
+      <p class="meta">Add your selected projects here.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <div class="item">
+        <h3>University Name</h3>
+        <div class="meta">Degree Program · Year – Year</div>
+        <p>Relevant lab, advisor, thesis topic, or coursework can go here.</p>
+      </div>
+    </section>
+
+    <section id="cv">
+      <h2>CV</h2>
+      <p>
+        You can download my latest CV here.
+      </p>
+      <a class="button" href="cv.pdf">Download CV</a>
+    </section>
+
+    <footer>
+      © 2026 Sangwon Son. Built with GitHub Pages.
+    </footer>
+  </main>
+</body>
+</html>
